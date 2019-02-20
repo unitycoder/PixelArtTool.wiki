@@ -1,0 +1,3 @@
+- Grab palette from screen or image (gets unique pixel colors into palette)
+- Copy-paste using clipboard
+- Select rectangle tool (to move pixel areas around in canvas)
