@@ -2,6 +2,7 @@ Soon
 - Grab palette from screen or image (gets unique pixel colors into palette)
 - Copy-paste using clipboard
 - Smart erase (uses neighboring pixels to fill erased pixel)
+- Keep raw backup on file (every x minutes or so, in case of crash)
  
 Later
 - Select rectangle tool (to move pixel areas around in canvas)
