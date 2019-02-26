@@ -11,7 +11,9 @@
 - ctrl+s save as
 - ctrl+shift+s save as
 - ctrl+o load/open
-- cursor grid position preview (with rectangle) 
+- ctrl+n new image
+- cursor grid position preview (with rectangle perhaps) 
+- warning if closing app without saving modified image (but not for empty image)
 
 ## Later
 - Select rectangle tool (to move pixel areas around in canvas)
@@ -24,6 +26,7 @@
 - dropdown shadow tool
 - text support? using bitmap fonts?
 - custom save format that supports layers data or settings? (outline, adjustment layers..?)
+- allow different canvas resolutions
 
 ***
 
