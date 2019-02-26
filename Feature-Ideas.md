@@ -1,19 +1,31 @@
-Soon
+## Soon
 - Grab palette from screen or image (gets unique pixel colors into palette)
 - Smart erase (uses neighboring pixels to fill erased pixel)
 - Keep raw backup on file (every x minutes or so, in case of crash)
 - Set transparent background to magenda/pink, while not having alpha support on copy/paste yet
 - bake black outlines to main image when saving/copying it
 - allow mouse drag on color picker area (hue/sat rectangles)
+- ui black text is not visible
+- add icons for undo/redo
+- allow setting symmetry position
+- ctrl+s save as
+- ctrl+shift+s save as
+- ctrl+o load/open
  
-Later
+
+## Later
 - Select rectangle tool (to move pixel areas around in canvas)
 - Animated frames (with onion skin frames)
 - Save as .gif (for static images too)
 - Adjustment Layers (for adjusting hue/sat/lightness/brightness/.. of whole image, while keeping original)
-
+- Transparency support for copy/paste
+- Color Picker: pick lightness from existing brightness bar, if exact value match is there
+- tool to replace color in image
+- dropdown shadow tool
+- text support? using bitmap fonts?
+- custom save format that supports layers data or settings? (outline, adjustment layers..?)
 
 ***
 
-DONE
+## DONE
 - Copy-paste using clipboard
