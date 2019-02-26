@@ -27,6 +27,8 @@
 - text support? using bitmap fonts?
 - custom save format that supports layers data or settings? (outline, adjustment layers..?)
 - allow different canvas resolutions
+- save image to users own cloud
+- unity connection
 
 ***
 
