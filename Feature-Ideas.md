@@ -11,7 +11,7 @@
 - ctrl+s save as
 - ctrl+shift+s save as
 - ctrl+o load/open
- 
+- cursor grid position preview (with rectangle) 
 
 ## Later
 - Select rectangle tool (to move pixel areas around in canvas)
