@@ -8,7 +8,6 @@
 - allow setting symmetry position
 - ctrl+o load/open image
 - warning if closing app without saving modified image (but not for empty image)
-- show * in title if image has been modified but not saved
 - lock or limit toolbars from being dragged away
 
 ## Later
@@ -35,7 +34,7 @@
 - include builtin palettes
 - palette color sorting options
 - option to invert current color
-
+- smart quick select, double click with shift down? (selects pixels by floodfill or by connected pixels)
 
 ***
 
@@ -47,3 +46,4 @@
 - ctrl+n new image
 - ctrl+s save to current file (or ask for file if not saved yet)
 - cursor grid position preview (with rectangle perhaps) 
+- show * in title if image has been modified but not saved
