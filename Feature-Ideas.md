@@ -35,6 +35,8 @@
 - palette color sorting options
 - option to invert current color
 - smart quick select, double click with shift down? (selects pixels by floodfill or by connected pixels)
+- controller support (draw with xbox controller)
+- mobile remote? draw with mobile touch screen
 
 ***
 
