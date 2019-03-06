@@ -40,6 +40,8 @@
 - controller support (draw with xbox controller)
 - mobile remote? draw with mobile touch screen
 - smart unfill?
+- random sprite generator (like those spaceship sprite generators)
+- sprite/pattern generator scripts?
 
 ***
 
