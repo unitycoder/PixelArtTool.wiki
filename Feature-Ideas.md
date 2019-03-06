@@ -9,6 +9,8 @@
 - ctrl+o load/open image
 - warning if closing app without saving modified image (but not for empty image)
 - lock or limit toolbars from being dragged away
+- smart unfill
+
 
 ## Later
 - Select rectangle tool (to move pixel areas around in canvas)
