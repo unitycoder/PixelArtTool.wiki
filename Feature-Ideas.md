@@ -9,8 +9,8 @@
 - ctrl+o load/open image
 - warning if closing app without saving modified image (but not for empty image)
 - lock or limit toolbars from being dragged away
-- smart unfill
-
+- show color html code
+- set current color using html color code
 
 ## Later
 - Select rectangle tool (to move pixel areas around in canvas)
@@ -39,6 +39,7 @@
 - smart quick select, double click with shift down? (selects pixels by floodfill or by connected pixels)
 - controller support (draw with xbox controller)
 - mobile remote? draw with mobile touch screen
+- smart unfill?
 
 ***
 
