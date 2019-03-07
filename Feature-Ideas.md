@@ -45,6 +45,13 @@
 - smart unfill?
 - random sprite generator (like those spaceship sprite generators)
 - sprite/pattern generator scripts?
+- sand/snow/water simulation (falling pixels that settle on top of objects)
+- add shiny edges tool
+- blur tool
+- slime tool (pixels spread, but stops on non-invisible pixels)
+- pixel lights (place on canvas, light area is drawn)
+- normal map generator (from image or separate layer)
+- height map generator (from image or separate layer)
 
 ***
 
