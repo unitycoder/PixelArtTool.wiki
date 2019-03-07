@@ -52,6 +52,7 @@
 - pixel lights (place on canvas, light area is drawn)
 - normal map generator (from image or separate layer)
 - height map generator (from image or separate layer)
+- slimify tool (falling drops from objects)
 
 ***
 
