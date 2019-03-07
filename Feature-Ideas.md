@@ -11,8 +11,9 @@
 - lock or limit toolbars from being dragged away
 - show color html code
 - set current color using html color code
-
-## Later
+- gradient lines
+- color cycle drawing mode (like DeluxePaint, color keeps changing while drawing)
+- drawing masks: modeA: draw only behind (on empty pixels), modeB: draw only on top (used pixels)
 - Select rectangle tool (to move pixel areas around in canvas)
 - Animated frames (with onion skin frames)
 - Save as .gif (for static images too)
