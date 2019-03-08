@@ -1,4 +1,4 @@
-## Soon
+## TODO
 - Grab palette from screen or image (gets unique pixel colors into palette)
 - Smart erase (uses neighboring pixels to fill erased pixel)
 - Keep raw backup on file (every x minutes or so, in case of crash)
@@ -66,6 +66,7 @@
 - export image
     - export resolution multiplier x2 x4
     - export formats: png, gif, ..
+- full screen mode (drawing canvas and maybe toggleable tools)
 - 
 
 ***
