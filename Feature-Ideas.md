@@ -56,6 +56,16 @@
 - spray paint tool (like old Paint)
 - Fire tool (like Photoshop)
 - Palette optimizer tool (reduce colors)
+- settings window
+    - settings: set grid alpha and background color
+    - settings: show grid
+    - settings: default resolution
+    - settings: default palette
+    - settings: default current color
+    - settings: current cell rectangle outline color (and filled or not)
+- export image
+    - export resolution multiplier x2 x4
+    - export formats: png, gif, ..
 - 
 
 ***
