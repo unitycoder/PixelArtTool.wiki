@@ -49,10 +49,14 @@
 - add shiny edges tool
 - blur tool
 - slime tool (pixels spread, but stops on non-invisible pixels)
-- pixel lights (place on canvas, light area is drawn)
-- normal map generator (from image or separate layer)
-- height map generator (from image or separate layer)
+- pixel lights (place on canvas, lights 'fov' area is drawn)
+- normal map generator (from image or separate layer to paint)
+- height map generator (from image or separate layer to paint)
 - slimify tool (falling drops from objects)
+- spray paint tool (like old Paint)
+- Fire tool (like Photoshop)
+- Palette optimizer tool (reduce colors)
+- 
 
 ***
 
