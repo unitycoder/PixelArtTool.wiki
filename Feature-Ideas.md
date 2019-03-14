@@ -67,6 +67,10 @@
     - export resolution multiplier x2 x4
     - export formats: png, gif, ..
 - full screen mode (drawing canvas and maybe toggleable tools)
+- quick palette swap (multiple palettes)
+- small sepatate working palette: you can pick certain colors into "quick palette" (for example when working on foliage, need only certain colors)
+- shiny sprinkle effect maker (star spraying tool or post process: apply shiny starts on bright pixels)
+- post processing effects?
 - 
 
 ***
