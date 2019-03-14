@@ -71,6 +71,7 @@
 - small sepatate working palette: you can pick certain colors into "quick palette" (for example when working on foliage, need only certain colors)
 - shiny sprinkle effect maker (star spraying tool or post process: apply shiny starts on bright pixels)
 - post processing effects?
+- pixel art resource quick list (not in app) for online tools like sprite character generator etc
 - 
 
 ***
