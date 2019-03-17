@@ -67,6 +67,7 @@
 - post processing effects?
 - pixel art resource quick list (not in app) for online tools like sprite character generator etc
 - zoomable/scrollable drawing window
+- easy backup save system (auto incremental saves or so)
 
 ***
 
