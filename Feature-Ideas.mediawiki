@@ -22,16 +22,13 @@
 - Adjustment Layers (for adjusting hue/sat/lightness/brightness/.. of whole image, while keeping original)
 - Transparency support for copy/paste
 - Color Picker: pick lightness from existing brightness bar, if exact value match is there
-- tool to replace color in image
 - dropshadow tool
 - text support? using bitmap fonts?
 - custom save format that supports layers data or settings? (outline, adjustment layers..?)
-- allow different canvas resolutions
 - save image to users own cloud
 - unity connection
 - fill holes tool (fills missing pixels, from fast drawing, uses neighbor pixels)
 - layer system
-- better line drawing system
 - arrow keys could pan image (or move cursor? so could draw without mouse)
 - brush size
 - custom palette creator (assign picked or current color to palette)
@@ -56,13 +53,9 @@
 - spray paint tool (like old Paint)
 - Fire tool (like Photoshop)
 - Palette optimizer tool (reduce colors)
-- settings window
-    - settings: set grid alpha and background color
-    - settings: show grid
-    - settings: default resolution
-    - settings: default palette
-    - settings: default current color
-    - settings: current cell rectangle outline color (and filled or not)
+- settings: default palette
+- settings: default current color
+- settings: current cell rectangle outline color (and filled or not)
 - export image
     - export resolution multiplier x2 x4
     - export formats: png, gif, ..
@@ -85,3 +78,9 @@
 - ctrl+s save to current file (or ask for file if not saved yet)
 - cursor grid position preview (with rectangle perhaps) 
 - show * in title if image has been modified but not saved
+- tool to replace color in image
+- allow different canvas resolutions
+- better line drawing system
+- settings: set grid alpha and background color
+- settings: show grid
+- settings: default resolution
