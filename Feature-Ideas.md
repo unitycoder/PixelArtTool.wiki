@@ -27,6 +27,7 @@
 - custom save format that supports layers data or settings? (outline, adjustment layers..?)
 - save image to users own cloud
 - unity connection
+    - bitmap to level
 - fill holes tool (fills missing pixels, from fast drawing, uses neighbor pixels)
 - layer system
 - arrow keys could pan image (or move cursor? so could draw without mouse)
@@ -65,7 +66,7 @@
 - shiny sprinkle effect maker (star spraying tool or post process: apply shiny starts on bright pixels)
 - post processing effects?
 - pixel art resource quick list (not in app) for online tools like sprite character generator etc
-- 
+- zoomable/scrollable drawing window
 
 ***
 
