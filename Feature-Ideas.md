@@ -69,6 +69,7 @@
 - zoomable/scrollable drawing window
 - easy backup save system (auto incremental saves or so)
 - tiling tools and preview (to easily create seamless textures)
+- fully customizable layout (by allowing user to drag'n'lock components anywhere)
 
 ***
 
