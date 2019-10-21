@@ -1,4 +1,5 @@
 ## TODO
+- export .ico file
 - Grab palette from screen or image (gets unique pixel colors into palette)
 - Smart erase (uses neighboring pixels to fill erased pixel)
 - Keep raw backup on file (every x minutes or so, in case of crash)
